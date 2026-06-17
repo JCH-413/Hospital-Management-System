@@ -1,4 +1,4 @@
-# DB_PROJECT
+# HOSPITAL MANAGEMENT SYSTEM (DBMS PROJECT)
 
 I made this Hospital Management System as my DBMS project in my 4th semester in 2024.
 
